@@ -1,6 +1,9 @@
 # dmail
 
-An AutoHotkey v2 script for the **new Outlook for Windows** (`olk.exe`). With a message selected, press **F9** and dmail finds every message from that sender and selects them all, so you can review the selection and press **Delete** yourself.
+<img src="banner.jpg" style="max-width:800px;">
+
+An AutoHotkey v2 script for the **new Outlook for Windows** (`olk.exe`).  
+With a message selected, press **F9** and dmail finds every message from that sender and selects them all, so you can review the selection and press **Delete** yourself.
 
 dmail never deletes anything. It only selects.
 
